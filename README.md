@@ -1,7 +1,17 @@
 <h1 align="center">Samuel Zuleta Castañeda</h1>
 <p align="center">
   <b>Full Stack Developer</b> · Estudiante de Ingeniería de Sistemas y Computación (UTP)<br/>
-  📍 Pereira, Colombia
+  📍 Pereira, Colombia · Abierto a prácticas y freelance
+</p>
+
+<p align="center">
+  <a href="https://samuelzuleta.com"><img src="https://img.shields.io/badge/Portafolio-samuelzuleta.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/samuel-zuleta-casta%C3%B1eda-8560071a9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://samuelzuleta.com/Samuel_Zuleta_HV.pdf"><img src="https://img.shields.io/badge/Hoja_de_vida-PDF-555555?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Hoja de vida" /></a>
+</p>
+
+<p align="center">
+  👉 <b><a href="https://samuelzuleta.com">samuelzuleta.com</a></b>: casos de estudio con demo en vivo, código de ejemplo y el detalle de cada proyecto (español / English)
 </p>
 
 <p align="center">
@@ -31,10 +41,10 @@ Me enfoco en productos completos y mantenibles: seguridad desde la base de datos
 
 ## Proyectos destacados
 
-> Los repositorios son privados por acuerdos con clientes. Aquí resumo alcance, arquitectura y stack; el detalle técnico está disponible bajo solicitud.
+> La mayoría de los repositorios son privados por acuerdos con clientes. Aquí resumo alcance, arquitectura y stack; cada proyecto tiene su caso de estudio completo en [samuelzuleta.com](https://samuelzuleta.com).
 
 ### Landing corporativa — Hispánica Constructora
-**En vivo:** [hispanicaconstructora.com](https://hispanicaconstructora.com)
+**En vivo:** [hispanicaconstructora.com](https://hispanicaconstructora.com) · **Caso de estudio:** [samuelzuleta.com/es/proyectos/hispanica](https://samuelzuleta.com/es/proyectos/hispanica)
 
 Sitio web oficial de una constructora, orientado a generación de leads y presencia digital.
 
@@ -49,7 +59,7 @@ Sitio web oficial de una constructora, orientado a generación de leads y presen
 ---
 
 ### IA para Auditoría Contable y Revisoría Fiscal — Curso interactivo
-**En vivo:** [auditoriacontable.vercel.app](https://auditoriacontable.vercel.app)
+**En vivo:** [auditoriacontable.vercel.app](https://auditoriacontable.vercel.app) · **Caso de estudio:** [samuelzuleta.com/es/proyectos/auditoria-contable](https://samuelzuleta.com/es/proyectos/auditoria-contable)
 
 Desarrollado para una firma de consultoría contable y auditoría. Aplicación educativa que enseña a contadores, auditores y revisores fiscales colombianos a usar IA (Claude) en su trabajo, fundamentada en el DUR Tributario (Decreto 1625 de 2016) y el Decreto 2420 de 2015.
 
@@ -64,9 +74,10 @@ Desarrollado para una firma de consultoría contable y auditoría. Aplicación e
 
 ---
 
-### Plataforma LMS / marketplace de cursos (proyecto freelance)
+### DayCode — Plataforma LMS / marketplace de cursos (proyecto freelance)
+**Demo (clon rediseñado con datos de prueba):** [day-c0de.vercel.app](https://day-c0de.vercel.app) · **Caso de estudio:** [samuelzuleta.com/es/proyectos/daycode](https://samuelzuleta.com/es/proyectos/daycode)
 
-Plataforma de aprendizaje online completa —venta de cursos, streaming de video protegido, comunidad y CRM— construida de extremo a extremo en **5 módulos** con **55+ historias de usuario** aceptadas. El cliente opera el negocio de forma **autosuficiente desde el panel de administración**, sin depender del desarrollador para el día a día.
+Lideré el desarrollo con un equipo de **cinco desarrolladores**. Plataforma de aprendizaje online completa —venta de cursos, streaming de video protegido, comunidad y CRM— construida de extremo a extremo en **5 módulos** con **55+ historias de usuario** aceptadas. El cliente opera el negocio de forma **autosuficiente desde el panel de administración**, sin depender del desarrollador para el día a día.
 
 **Panel de administración autosuficiente**
 - **Creación y edición de cursos** con editor master-detail: curso → módulos → lecciones, contenido en Markdown, trailer y portada
@@ -84,7 +95,7 @@ Plataforma de aprendizaje online completa —venta de cursos, streaming de video
 
 **Seguridad**
 - Autenticación con Google OAuth + correo, **MFA (TOTP)**, bloqueo por fuerza bruta y CAPTCHA
-- **49 tablas con Row Level Security**, ~280 políticas; el navegador nunca es la autoridad
+- **50 tablas con Row Level Security**, ~280 políticas; el navegador nunca es la autoridad
 - Precio cotizado y firmado en servidor, webhooks de pago verificados por firma
 - Saneamiento de texto en base de datos, CSP estricta y headers de seguridad
 
@@ -112,6 +123,30 @@ Además: **57 specs E2E con Playwright** (incluidas 27 pruebas adversariales de 
 
 ---
 
+### SIGI — Gestión de incapacidades médicas (proyecto universitario)
+**En vivo:** [sigi-bice.vercel.app](https://sigi-bice.vercel.app/iniciar-sesion) · **Código:** [github.com/SamuelZuleta1/SIGI](https://github.com/SamuelZuleta1/SIGI) · **Caso de estudio:** [samuelzuleta.com/es/proyectos/sigi](https://samuelzuleta.com/es/proyectos/sigi)
+
+Sistema web que lleva el trámite completo de incapacidades médicas, desde el registro hasta el cobro a la EPS y el archivo: 12 módulos que cubren 17 casos de uso.
+
+---
+
+### ArranK — Plataforma de primer empleo (prototipo)
+**En vivo:** [arrank.vercel.app](https://arrank.vercel.app/) · **Caso de estudio:** [samuelzuleta.com/es/proyectos/arrank](https://samuelzuleta.com/es/proyectos/arrank)
+
+Prototipo navegable que conecta a personas sin experiencia con empresas que contratan perfiles junior (proyecto de Administración de Empresas, UTP; datos de ejemplo, sin backend).
+
+---
+
+## Formación y certificaciones
+
+- **Ingeniería de Sistemas y Computación**, Universidad Tecnológica de Pereira (en curso) · Promedio 4.3 / 5.0
+- **Diseño de Experiencia del Usuario (UX)** · Certificado profesional de Google (dic. 2026)
+- **AWS Certified AI Practitioner (AIF-C01)** · en preparación
+- **Introduction to Cybersecurity** · Cisco Networking Academy (jul. 2025)
+- Idiomas: español nativo · inglés B1 (Cambridge)
+
+---
+
 ## Cómo trabajo
 
 - Historias de usuario en **Gherkin** y entregas por módulos con acta de aceptación
@@ -124,4 +159,7 @@ Además: **57 specs E2E con Playwright** (incluidas 27 pruebas adversariales de 
 
 ## Contacto
 
+- 🌐 Portafolio: [samuelzuleta.com](https://samuelzuleta.com) ([English](https://samuelzuleta.com/en))
+- 💼 LinkedIn: [Samuel Zuleta Castañeda](https://www.linkedin.com/in/samuel-zuleta-casta%C3%B1eda-8560071a9)
+- 📄 Hoja de vida: [español](https://samuelzuleta.com/Samuel_Zuleta_HV.pdf) · [English](https://samuelzuleta.com/Samuel_Zuleta_CV.pdf)
 - ✉️ [samuelzuleta276@gmail.com](mailto:samuelzuleta276@gmail.com)
